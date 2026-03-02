@@ -7,7 +7,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
-
+//Modifying the file to see what it shows in git status and this for learning purpose
 public class MyFirstSeleniumTest {
 
 	public static void main(String[] args) throws InterruptedException {
