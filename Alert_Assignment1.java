@@ -12,7 +12,7 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.firefox.FirefoxDriver;
 
-public class Alert_Assignment1 {
+public class Alert_Assignment1FeatureScheduleBranch {
 	
 	WebDriver driver;
 	Alert myAlert;
