@@ -12,14 +12,15 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.firefox.FirefoxDriver;
 
-public class Alert_Assignment1Main {
-	
+
+public class Alert_Assignment1 {
+
 	WebDriver driver;
 	Alert myAlert;
 	
   @Test
-  
-//This is modified in Main branch
+
+  //This is modified in feature_schedule branch
   //f is test case method so need to give some meaning full name
   public void loginToSTCTourismWebsite() throws InterruptedException {
 	  
