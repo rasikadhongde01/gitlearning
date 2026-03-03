@@ -19,6 +19,7 @@ public class Alert_Assignment1FeatureSchedule {
 	
   @Test
   
+//This is modified in Main branch
   //f is test case method so need to give some meaning full name
   public void loginToSTCTourismWebsite() throws InterruptedException {
 	  
