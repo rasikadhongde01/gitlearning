@@ -18,7 +18,7 @@ public class Alert_Assignment1FeatureScheduleBranch {
 	Alert myAlert;
 	
   @Test
-  
+  //This is modified in feature_schedule branch
   //f is test case method so need to give some meaning full name
   public void loginToSTCTourismWebsite() throws InterruptedException {
 	  
